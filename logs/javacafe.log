@@ -1,0 +1,19 @@
+2026-01-20 09:54:05.123 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-20 09:54:05.226 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 86 ms. Found 1 JDBC repository interface.
+2026-01-20 09:54:05.769 [main] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-20 09:54:05.788 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-20 09:54:05.850 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-01-20 09:54:06.625 [main] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Initialized ---
+2026-01-20 09:54:06.628 [main] INFO  com.ehu.javacafe.MainAnnotation - Selector 1: com.ehu.javacafe.service.BeverageSelectorRandom@3e104d4b
+2026-01-20 09:54:06.628 [main] INFO  com.ehu.javacafe.MainAnnotation - Selector 2: com.ehu.javacafe.service.BeverageSelectorRandom@55e2fe3c
+2026-01-20 09:54:06.628 [main] INFO  com.ehu.javacafe.MainAnnotation - Are selectors same instance? false
+2026-01-20 09:54:06.628 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 1
+2026-01-20 09:54:06.629 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 2
+2026-01-20 09:54:06.629 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 1
+2026-01-20 09:54:06.629 [main] INFO  com.ehu.javacafe.MainAnnotation - Selected Beverages: [com.ehu.javacafe.entity.Beverage@6cd164a6, com.ehu.javacafe.entity.Beverage@242a209e, com.ehu.javacafe.entity.Beverage@6cd164a6]
+2026-01-20 09:54:06.630 [main] INFO  com.ehu.javacafe.MainAnnotation - Waiting 3 seconds before requesting Lazy Service...
+2026-01-20 09:54:09.632 [main] INFO  c.e.j.s.DailyBeverageDiscountService - DailyBeverageDiscountService initialized at 09:54:09.632316200
+2026-01-20 09:54:09.632 [main] INFO  com.ehu.javacafe.MainAnnotation - Discount Service: 20% off on all Lattes!
+2026-01-20 09:54:09.635 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Shutting down embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false'
+2026-01-20 09:54:09.680 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-20 09:54:09.681 [main] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Closed ---

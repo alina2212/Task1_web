@@ -1,0 +1,15 @@
+com\ehu\javacafe\repository\BeverageRepository.class
+com\ehu\javacafe\service\BeverageSelector.class
+com\ehu\javacafe\repository\impl\DBBeverageRepository.class
+com\ehu\javacafe\service\DailyBeverageDiscountService.class
+com\ehu\javacafe\configuration\DatabaseConfiguration.class
+com\ehu\javacafe\repository\impl\Logger.class
+com\ehu\javacafe\service\BeverageHistoryService.class
+com\ehu\javacafe\repository\impl\JSONBeverageRepository$1.class
+com\ehu\javacafe\entity\Beverage.class
+com\ehu\javacafe\MainAnnotation.class
+com\ehu\javacafe\repository\BeverageCrudRepository.class
+com\ehu\javacafe\repository\impl\JSONBeverageRepository.class
+com\ehu\javacafe\service\CoffeeService.class
+com\ehu\javacafe\configuration\RepoConfig.class
+com\ehu\javacafe\service\BeverageSelectorRandom.class

@@ -1,0 +1,146 @@
+2026-01-19 22:41:14.486 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:41:14.621 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 111 ms. Found 1 JDBC repository interface.
+2026-01-19 22:41:15.353 [main] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:41:15.378 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:41:15.501 [main] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'coffeeService' defined in file [C:\Users\Alina\Desktop\web.java\task\target\classes\com\ehu\javacafe\service\CoffeeService.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.ehu.javacafe.repository.BeverageRepository' available: expected single matching bean but found 3: DBBeverageRepository,JSONBeverageRepository,beverageRepository
+2026-01-19 22:41:15.503 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:43:26.012 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:43:26.157 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 123 ms. Found 1 JDBC repository interface.
+2026-01-19 22:43:26.876 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:43:26.901 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:43:26.956 [com.ehu.javacafe.MainAnnotation.main()] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'coffeeService' defined in file [C:\Users\Alina\Desktop\web.java\task\target\classes\com\ehu\javacafe\service\CoffeeService.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.ehu.javacafe.repository.BeverageRepository' available: expected single matching bean but found 3: DBBeverageRepository,JSONBeverageRepository,beverageRepository
+2026-01-19 22:43:26.957 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:44:03.042 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:44:03.153 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 104 ms. Found 1 JDBC repository interface.
+2026-01-19 22:44:03.876 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:44:03.939 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:44:04.008 [com.ehu.javacafe.MainAnnotation.main()] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'coffeeService' defined in file [C:\Users\Alina\Desktop\web.java\task\target\classes\com\ehu\javacafe\service\CoffeeService.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.ehu.javacafe.repository.BeverageRepository' available: expected single matching bean but found 3: DBBeverageRepository,JSONBeverageRepository,beverageRepository
+2026-01-19 22:44:04.009 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:44:57.143 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:44:57.375 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 207 ms. Found 1 JDBC repository interface.
+2026-01-19 22:44:58.481 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:44:58.583 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:44:58.703 [com.ehu.javacafe.MainAnnotation.main()] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'coffeeService' defined in file [C:\Users\Alina\Desktop\web.java\task\target\classes\com\ehu\javacafe\service\CoffeeService.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.ehu.javacafe.repository.BeverageRepository' available: expected single matching bean but found 3: DBBeverageRepository,JSONBeverageRepository,beverageRepository
+2026-01-19 22:44:58.703 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:45:41.407 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:45:41.582 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 144 ms. Found 1 JDBC repository interface.
+2026-01-19 22:45:42.558 [main] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:45:42.602 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:45:42.727 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-01-19 22:45:43.346 [main] WARN  o.s.d.j.r.c.AbstractJdbcConfiguration - No dialect found; CustomConversions will be configured without dialect specific conversions
+2026-01-19 22:45:43.522 [main] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jdbcConverter' defined in com.ehu.javacafe.configuration.DatabaseConfiguration: Unsatisfied dependency expressed through method 'jdbcConverter' parameter 1: No qualifying bean of type 'org.springframework.jdbc.core.namedparam.NamedParameterJdbcOperations' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-01-19 22:45:43.523 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Shutting down embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false'
+2026-01-19 22:45:43.531 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:46:17.013 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:46:17.156 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 125 ms. Found 1 JDBC repository interface.
+2026-01-19 22:46:17.735 [com.ehu.javacafe.MainAnnotation.main()] ERROR c.e.j.r.impl.JSONBeverageRepository - Could not find beverages.json in resources
+2026-01-19 22:46:17.756 [com.ehu.javacafe.MainAnnotation.main()] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'JSONBeverageRepository' defined in file [C:\Users\Alina\Desktop\web.java\task\target\classes\com\ehu\javacafe\repository\impl\JSONBeverageRepository.class]: Failed to instantiate [com.ehu.javacafe.repository.impl.JSONBeverageRepository]: Constructor threw exception
+2026-01-19 22:47:16.789 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:47:16.949 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 143 ms. Found 1 JDBC repository interface.
+2026-01-19 22:47:17.948 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:47:17.995 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:47:18.143 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-01-19 22:47:18.888 [com.ehu.javacafe.MainAnnotation.main()] WARN  o.s.d.j.r.c.AbstractJdbcConfiguration - No dialect found; CustomConversions will be configured without dialect specific conversions
+2026-01-19 22:47:19.073 [com.ehu.javacafe.MainAnnotation.main()] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'jdbcConverter' defined in com.ehu.javacafe.configuration.DatabaseConfiguration: Unsatisfied dependency expressed through method 'jdbcConverter' parameter 1: No qualifying bean of type 'org.springframework.jdbc.core.namedparam.NamedParameterJdbcOperations' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+2026-01-19 22:47:19.074 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Shutting down embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false'
+2026-01-19 22:47:19.078 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:48:36.485 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:48:36.649 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 143 ms. Found 1 JDBC repository interface.
+2026-01-19 22:48:37.523 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:48:37.554 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:48:37.641 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-01-19 22:48:38.414 [com.ehu.javacafe.MainAnnotation.main()] WARN  o.s.d.j.r.c.AbstractJdbcConfiguration - No dialect found; CustomConversions will be configured without dialect specific conversions
+2026-01-19 22:48:38.833 [com.ehu.javacafe.MainAnnotation.main()] WARN  o.s.c.a.AnnotationConfigApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'beverageCrudRepository' defined in com.ehu.javacafe.repository.BeverageCrudRepository defined in @EnableJdbcRepositories declared on DatabaseConfiguration: Cannot resolve reference to bean 'org.springframework.data.relational.core.dialect.Dialect' while setting bean property 'dialect'
+2026-01-19 22:48:38.835 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Shutting down embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false'
+2026-01-19 22:48:38.838 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:49:17.715 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:49:18.032 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 277 ms. Found 1 JDBC repository interface.
+2026-01-19 22:49:19.012 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:49:19.081 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:49:19.259 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-01-19 22:49:20.815 [com.ehu.javacafe.MainAnnotation.main()] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Initialized ---
+2026-01-19 22:49:20.824 [com.ehu.javacafe.MainAnnotation.main()] INFO  com.ehu.javacafe.MainAnnotation - Selector 1: com.ehu.javacafe.service.BeverageSelectorRandom@50e01df7
+2026-01-19 22:49:20.825 [com.ehu.javacafe.MainAnnotation.main()] INFO  com.ehu.javacafe.MainAnnotation - Selector 2: com.ehu.javacafe.service.BeverageSelectorRandom@1ccd775c
+2026-01-19 22:49:20.825 [com.ehu.javacafe.MainAnnotation.main()] INFO  com.ehu.javacafe.MainAnnotation - Are selectors same instance? false
+2026-01-19 22:49:20.825 [com.ehu.javacafe.MainAnnotation.main()] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 3
+2026-01-19 22:49:20.827 [com.ehu.javacafe.MainAnnotation.main()] INFO  com.ehu.javacafe.MainAnnotation - Selected Beverages: [com.ehu.javacafe.entity.Beverage@18e15c18]
+2026-01-19 22:49:20.828 [com.ehu.javacafe.MainAnnotation.main()] INFO  com.ehu.javacafe.MainAnnotation - Waiting 3 seconds before requesting Lazy Service...
+2026-01-19 22:49:23.840 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.s.DailyBeverageDiscountService - DailyBeverageDiscountService initialized at 22:49:23.840836400
+2026-01-19 22:49:23.841 [com.ehu.javacafe.MainAnnotation.main()] INFO  com.ehu.javacafe.MainAnnotation - Discount Service: 20% off on all Lattes!
+2026-01-19 22:49:23.845 [com.ehu.javacafe.MainAnnotation.main()] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Shutting down embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false'
+2026-01-19 22:49:23.856 [com.ehu.javacafe.MainAnnotation.main()] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:49:23.864 [com.ehu.javacafe.MainAnnotation.main()] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Closed ---
+2026-01-19 22:50:58.064 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:50:58.181 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 104 ms. Found 1 JDBC repository interface.
+2026-01-19 22:50:58.905 [main] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:50:58.946 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:50:59.047 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-01-19 22:51:00.185 [main] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Initialized ---
+2026-01-19 22:51:00.196 [main] INFO  com.ehu.javacafe.MainAnnotation - Selector 1: com.ehu.javacafe.service.BeverageSelectorRandom@6b8280e6
+2026-01-19 22:51:00.197 [main] INFO  com.ehu.javacafe.MainAnnotation - Selector 2: com.ehu.javacafe.service.BeverageSelectorRandom@6f139fc9
+2026-01-19 22:51:00.198 [main] INFO  com.ehu.javacafe.MainAnnotation - Are selectors same instance? false
+2026-01-19 22:51:00.198 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 1
+2026-01-19 22:51:00.200 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 1
+2026-01-19 22:51:00.201 [main] INFO  com.ehu.javacafe.MainAnnotation - Selected Beverages: [com.ehu.javacafe.entity.Beverage@15dc339f, com.ehu.javacafe.entity.Beverage@15dc339f]
+2026-01-19 22:51:00.202 [main] INFO  com.ehu.javacafe.MainAnnotation - Waiting 3 seconds before requesting Lazy Service...
+2026-01-19 22:51:03.210 [main] INFO  c.e.j.s.DailyBeverageDiscountService - DailyBeverageDiscountService initialized at 22:51:03.210370800
+2026-01-19 22:51:03.210 [main] INFO  com.ehu.javacafe.MainAnnotation - Discount Service: 20% off on all Lattes!
+2026-01-19 22:51:03.214 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Shutting down embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false'
+2026-01-19 22:51:03.218 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:51:03.220 [main] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Closed ---
+2026-01-19 22:51:30.445 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:51:30.553 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 91 ms. Found 1 JDBC repository interface.
+2026-01-19 22:51:31.350 [main] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:51:31.393 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:51:31.503 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-01-19 22:51:32.519 [main] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Initialized ---
+2026-01-19 22:51:32.526 [main] INFO  com.ehu.javacafe.MainAnnotation - Selector 1: com.ehu.javacafe.service.BeverageSelectorRandom@5a2bd7c8
+2026-01-19 22:51:32.528 [main] INFO  com.ehu.javacafe.MainAnnotation - Selector 2: com.ehu.javacafe.service.BeverageSelectorRandom@7ca8d498
+2026-01-19 22:51:32.528 [main] INFO  com.ehu.javacafe.MainAnnotation - Are selectors same instance? false
+2026-01-19 22:51:32.528 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 3
+2026-01-19 22:51:32.533 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 3
+2026-01-19 22:51:32.534 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 4
+2026-01-19 22:51:32.534 [main] INFO  com.ehu.javacafe.MainAnnotation - Selected Beverages: [com.ehu.javacafe.entity.Beverage@55259aa7, com.ehu.javacafe.entity.Beverage@55259aa7, com.ehu.javacafe.entity.Beverage@19382338]
+2026-01-19 22:51:32.536 [main] INFO  com.ehu.javacafe.MainAnnotation - Waiting 3 seconds before requesting Lazy Service...
+2026-01-19 22:51:35.550 [main] INFO  c.e.j.s.DailyBeverageDiscountService - DailyBeverageDiscountService initialized at 22:51:35.550662100
+2026-01-19 22:51:35.551 [main] INFO  com.ehu.javacafe.MainAnnotation - Discount Service: 20% off on all Lattes!
+2026-01-19 22:51:35.554 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Shutting down embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false'
+2026-01-19 22:51:35.559 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:51:35.560 [main] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Closed ---
+2026-01-19 22:56:27.157 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:56:27.327 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 144 ms. Found 1 JDBC repository interface.
+2026-01-19 22:56:28.373 [main] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:56:28.413 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:56:28.540 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-01-19 22:56:30.205 [main] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Initialized ---
+2026-01-19 22:56:30.212 [main] INFO  com.ehu.javacafe.MainAnnotation - Selector 1: com.ehu.javacafe.service.BeverageSelectorRandom@5a2bd7c8
+2026-01-19 22:56:30.212 [main] INFO  com.ehu.javacafe.MainAnnotation - Selector 2: com.ehu.javacafe.service.BeverageSelectorRandom@7ca8d498
+2026-01-19 22:56:30.212 [main] INFO  com.ehu.javacafe.MainAnnotation - Are selectors same instance? false
+2026-01-19 22:56:30.213 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 4
+2026-01-19 22:56:30.214 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 4
+2026-01-19 22:56:30.215 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 3
+2026-01-19 22:56:30.215 [main] INFO  com.ehu.javacafe.MainAnnotation - Selected Beverages: [com.ehu.javacafe.entity.Beverage@55259aa7, com.ehu.javacafe.entity.Beverage@55259aa7, com.ehu.javacafe.entity.Beverage@19382338]
+2026-01-19 22:56:30.217 [main] INFO  com.ehu.javacafe.MainAnnotation - Waiting 3 seconds before requesting Lazy Service...
+2026-01-19 22:56:33.229 [main] INFO  c.e.j.s.DailyBeverageDiscountService - DailyBeverageDiscountService initialized at 22:56:33.229989800
+2026-01-19 22:56:33.229 [main] INFO  com.ehu.javacafe.MainAnnotation - Discount Service: 20% off on all Lattes!
+2026-01-19 22:56:33.233 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Shutting down embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false'
+2026-01-19 22:56:33.235 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:56:33.236 [main] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Closed ---
+2026-01-19 22:58:37.846 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2026-01-19 22:58:38.105 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 224 ms. Found 1 JDBC repository interface.
+2026-01-19 22:58:39.162 [main] INFO  c.e.j.r.impl.JSONBeverageRepository - Successfully loaded 4 beverages from JSON file
+2026-01-19 22:58:39.215 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Initializing... Opening file: beverage-history.txt
+2026-01-19 22:58:39.340 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Starting embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-01-19 22:58:41.161 [main] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Initialized ---
+2026-01-19 22:58:41.166 [main] INFO  com.ehu.javacafe.MainAnnotation - Selector 1: com.ehu.javacafe.service.BeverageSelectorRandom@5a2bd7c8
+2026-01-19 22:58:41.166 [main] INFO  com.ehu.javacafe.MainAnnotation - Selector 2: com.ehu.javacafe.service.BeverageSelectorRandom@7ca8d498
+2026-01-19 22:58:41.166 [main] INFO  com.ehu.javacafe.MainAnnotation - Are selectors same instance? false
+2026-01-19 22:58:41.166 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 4
+2026-01-19 22:58:41.168 [main] DEBUG c.e.j.r.impl.JSONBeverageRepository - Fetching beverage by ID: 3
+2026-01-19 22:58:41.169 [main] INFO  com.ehu.javacafe.MainAnnotation - Selected Beverages: [com.ehu.javacafe.entity.Beverage@55259aa7, com.ehu.javacafe.entity.Beverage@19382338]
+2026-01-19 22:58:41.169 [main] INFO  com.ehu.javacafe.MainAnnotation - Waiting 3 seconds before requesting Lazy Service...
+2026-01-19 22:58:44.198 [main] INFO  c.e.j.s.DailyBeverageDiscountService - DailyBeverageDiscountService initialized at 22:58:44.198817500
+2026-01-19 22:58:44.216 [main] INFO  com.ehu.javacafe.MainAnnotation - Discount Service: 20% off on all Lattes!
+2026-01-19 22:58:44.233 [main] INFO  o.s.j.d.e.EmbeddedDatabaseFactory - Shutting down embedded database: url='jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false'
+2026-01-19 22:58:44.248 [main] INFO  c.e.j.service.BeverageHistoryService - BeverageHistoryService: Destroying... Closing file.
+2026-01-19 22:58:44.253 [main] INFO  com.ehu.javacafe.MainAnnotation - --- Application Context Closed ---

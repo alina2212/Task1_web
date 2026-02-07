@@ -1,0 +1,14 @@
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\configuration\DatabaseConfiguration.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\configuration\RepoConfig.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\entity\Beverage.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\MainAnnotation.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\repository\BeverageCrudRepository.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\repository\BeverageRepository.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\repository\impl\DBBeverageRepository.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\repository\impl\JSONBeverageRepository.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\repository\impl\Logger.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\service\BeverageHistoryService.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\service\BeverageSelector.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\service\BeverageSelectorRandom.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\service\CoffeeService.java
+C:\Users\Alina\Desktop\web.java\task\src\main\java\com\ehu\javacafe\service\DailyBeverageDiscountService.java
